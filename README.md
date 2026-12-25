@@ -12,13 +12,13 @@ Run, swing and fly over the roofs, close the open eyes, come home. Five short ni
 | **Windows 10 or 11** | **[Download for Windows](../../releases/latest/download/NightOfMasks.zip)** (about 310 MB) |
 | **Mac with an Apple chip** (M1 or newer, macOS 13 or newer) | **[Download for Mac](../../releases/latest/download/NightOfMasks-Mac.zip)** (about 330 MB), **brand new and not tried on a real Mac yet**: please tell me if it starts |
 
-No account, no installer, no internet needed to play. The very first start takes a little longer than the next ones.
+No account, no installer, no internet needed to play. The very first start takes longer than the next ones and may stutter.
 
 **Windows:** unpack the whole zip (right click, "Extract all"), then start `NightOfMasks.exe`. Windows may say "Windows protected your PC", because the game is not signed (a signature costs money every year). Click **More info**, then **Run anyway**.
 
 **Mac:** unpack the zip and drag the game into Applications. The first time you open it, your Mac will refuse, because the game is not registered with Apple (that costs money every year too). Click Done, open **System Settings, Privacy & Security**, scroll down, click **Open Anyway**. On macOS 13 or 14 you can also right click the game and choose Open. A mouse or a gamepad is much better than the trackpad; with a trackpad, hold **E** to swing.
 
-**Which computer?** The game chooses its graphics by itself. A gaming laptop shows all of it (tested on an RTX 3050). Small built-in graphics work too: about 50 pictures a second on the chip of a Ryzen 5 5600H. Older ones will be slower. If it is not smooth: Esc, Settings, Graphics.
+**Which computer?** The game chooses its graphics by itself. A gaming laptop shows all of it (tested on an RTX 3050). Small built-in graphics can play too: 49 to 59 pictures a second in full HD on the chip of a Ryzen 5 5600H. Older ones will be slower. **Not tested yet: Intel graphics and big AMD cards**, so please tell me how it runs. On AMD the window may close and open again once at the start, that is normal. If it is not smooth: Esc, Settings, Graphics.
 
 ## Please tell me what you think
 
